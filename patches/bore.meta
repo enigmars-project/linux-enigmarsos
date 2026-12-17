@@ -2,13 +2,13 @@
 # patches/bore.patch is the verbatim upstream file. Do not edit the patch
 # by hand. Refresh it with ./scripts/update-bore.sh.
 
-BORE_VERSION=7.0.0
-BORE_COMMIT=575c13bd2d8a0d96a2d445a87d5a71d20890b631
-BORE_DATE=2026-11-24
+BORE_VERSION=7.0.2
+BORE_COMMIT=b786b1b383c97f5098bf738f48cfc48b77e5d404
+BORE_DATE=2026-12-15
 BORE_CHANNEL=stable
 BORE_DESIGNED_FOR_KERNEL=7.3-rc2
 BORE_UPSTREAM_REPO=https://github.com/firelzrd/bore-scheduler
-BORE_UPSTREAM_PATH=patches/stable/0001-linux7.3-rc2-bore-7.0.0.patch
+BORE_UPSTREAM_PATH=patches/stable/0001-linux7.3-rc2-bore-7.0.2.patch
 BORE_LICENSE=GPL-2.0-only
-BORE_SHA256=0de0f56c2e3db14b4bb2797aa0362a623d4b7e39643add1da65f91a1cedcdcfd
-BORE_B2SUM=cdff5790d6698313cf3e007257a13fd575b3e5c0d6a9661a69ccb66908b5aada4c1e18afecdea38fdf4ff0d0a0b00d9c42fac44443be43170f41ea332bbcbe8e
+BORE_SHA256=a68ca8c430336be6166f7c3caaf4746f1649a058fc178a4b363b606486e6cbcf
+BORE_B2SUM=834eb59dddd348814d5076b4234de1da5d9782a618057ae2989fe9a54c70f4956373d4c7fc93b6da095c4b74fc2aa6271cb42c735368d64fc64d13edacedaf9e
