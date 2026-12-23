@@ -2,7 +2,7 @@
 # Contributor: Jan Alexander Steffens (heftig) <heftig@archlinux.org>
 #
 # Derived from the official Arch Linux `linux-lts` PKGBUILD (0BSD).
-# Tracked Arch package: linux-lts 6.18.68-2
+# Tracked Arch package: linux-lts 6.18.71-1
 #
 # This is not a kernel fork. The tree is:
 #   vanilla Linux 6.18.51 + Arch linux-lts patches + BORE 6.8.0
@@ -12,7 +12,7 @@
 # (linux-enigmarsos) and is installed by Calamares.
 
 pkgbase=linux-enigmarsos-lts
-pkgver=6.18.68
+pkgver=6.18.71
 pkgrel=3
 pkgdesc='EnigmarsOS Linux LTS'
 url='https://github.com/enigmars-project/linux-enigmarsos'
@@ -45,7 +45,7 @@ options=(
 )
 
 # Arch linux-lts package this PKGBUILD was last synchronized against.
-_arch_pkgrel=2
+_arch_pkgrel=1
 _srcname=linux-$pkgver
 _srctag=v$pkgver
 
@@ -55,8 +55,8 @@ _srctag=v$pkgver
 _x86_64_march=x86-64-v2
 
 # BORE pin. Keep in sync with patches/bore.meta.
-_bore_version=7.0.2
-_bore_commit=b786b1b383c97f5098bf738f48cfc48b77e5d404
+_bore_version=7.0.6
+_bore_commit=09d41733c49af7eaa1709e4cff32166b8097af29
 _bore_designed_for=6.18.62
 
 source=(
@@ -74,22 +74,22 @@ validpgpkeys=(
   ABAF11C65A2970B130ABE3C479BE3E4300411886  # Linus Torvalds
   647F28654894E3BD457199BE38DBBDC86092693E  # Greg Kroah-Hartman
 )
-b2sums=('9bb924b42a3f8197ad16d80d6cc83039f2560840f7d0b655b9023a65736ffb40cedf6f833b7b482347055a75915207e60d13e3ca061adf2b9c2c3179f05183e8'
+b2sums=('c61223db9105770892387d90fcb46bb5e796f92482a953ad01bb186115a32ba5ee393fa8c342bc60d8141a4a4117655837c905ded0235039a2036bf04f9f7743'
         'SKIP'
         '6da4d826e1f432b6fc148adbb636e338bfef4e51233c2fc78446666cd322b66b4846377524ede92dcea376b29359a2ecd2f9900f509c696fc5cd6efcc90363cd'
         'bef18d34c0864787aa372db1a3d179a527741e1a86501918badba436555cdb38762a51cc6398230a7534bda276693792a2224f68a045dcdb6bdea63a96edc41b'
         'a612d5ea58485eeaa5cce0b30074ab3188f4321c4759448780de2f3f656821356d640df433e31bd4e8f2c9719c8e275374ddea29b9504335ed0981be5ac7bf7b'
-        '738683182e0e91cd63a10da2c4e22ec12bcbefed4d0b36e44ead169c563570b9a54a0b9690d6cdf8c4656361b23ca6d3d0442f61c796c645316fede69f887417'
+        'b1fc206841b7a96e51eecd486ba9726a998f6abbc89c1fa20516af3f65a6b2dc80a8e5051db83bb8bc36dad857ff2c27f78fa5dec7acc3faa22e5e213e765566'
         '8d90f477415b6cb19e5c2a906ad88fb42f27e6beabdfb405ea80b47b3b5f32c5f1903535375b19b69d6189f7020139fe55c66c05d51cd7bec305df76ee72499f')
 b2sums_x86_64=('39c3a4c39eb3e1f613421b576f411915c3ec70420a8e74becb1b9f3dd5466def8c88e41f5606e8696142a4eb3dc62c574ce2203c4377b9d9b75605d3706bb9f4')
 
 # https://www.kernel.org/pub/linux/kernel/v6.x/sha256sums.asc
-sha256sums=('9d7f704852de64d324b3583de3c639762895dfb4a00ef788a7109ac6591e340b'
+sha256sums=('d11c81147c62c5e79497a5b21c53e157cc76ffca768b677f52d8433664896536'
             'SKIP'
             'fc4525901142589d4bf7d2b8d1bc474647bff879e610147cd3498eca935a2289'
             'a5497e9e0a47a581cf7d259419b1ede98096512d2e671222caf59a06816c9167'
             '44caa7c6a79055539f16ab118bece58934cdf93557643a50017634366c864b91'
-        '6eeeda6b75423aa97154e0467d596cee493a584c9137ec7b1711b54dfe4d0f3d'
+        '63b0640af56f4de1862503d4324b49ab4f83177a7d13ccdc78a30b2f4d01f561'
         '39b41963f4925b6ef1391ca41869d7d76335af36d242eb85bbbc06d4a7d5a527')
 
 export KBUILD_BUILD_HOST=enigmarsos
